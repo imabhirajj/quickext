@@ -18,7 +18,7 @@ A template repository for creating **TurboWarp/Scratch extensions** with CI/CD w
 
 - Node.js 18+ or 20+
 - npm or yarn
-- TurboWarp or Scratch 3.0+ environment 
+- TurboWarp or Scratch 3.0+ environment
 
 ### Installation
 
