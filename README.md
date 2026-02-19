@@ -18,7 +18,7 @@ A template repository for creating **TurboWarp/Scratch extensions** with CI/CD w
 
 - Node.js 18+ or 20+
 - npm or yarn
-- TurboWarp or Scratch 3.0+ environment
+- TurboWarp or Scratch 3.0+ environment 
 
 ### Installation
 
@@ -131,7 +131,7 @@ Customize your extension metadata in `src/manifest.json`:
   "version": "1.0.0",
   "description": "What does my extension do?",
   "author": "Your Name",
-  "licence": "MIT"
+  "license": "MIT"
 }
 ```
 
@@ -142,7 +142,7 @@ The metadata is automatically inserted into the extension header:
 // ID: myExtension
 // Description: What does my extension do?
 // By: Your Name
-// Licence: MIT
+// License: MIT
 // Version 1.0.0
 ```
 
